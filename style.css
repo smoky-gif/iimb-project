@@ -1,0 +1,93 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  }
+
+body {
+font-family: 'Poppins', sans-serif;
+background: #f5f7fa;
+}
+
+/* NAVBAR */
+nav {
+display: flex;
+justify-content: space-between;
+align-items: center;
+background: #1e3a8a;
+color: white;
+padding: 15px 30px;
+}
+
+nav a {
+color: white;
+margin-left: 15px;
+text-decoration: none;
+font-size: 14px;
+}
+
+nav a:hover {
+text-decoration: underline;
+}
+
+/* HEADER */
+header {
+text-align: center;
+padding: 50px 20px;
+}
+
+header h1 {
+font-size: 32px;
+color: #1e3a8a;
+}
+
+header p {
+color: #555;
+}
+
+/* CARD DESIGN */
+.card {
+background: white;
+margin: 20px auto;
+padding: 20px;
+width: 80%;
+max-width: 700px;
+border-radius: 12px;
+box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* HEADINGS */
+h2 {
+margin-bottom: 10px;
+color: #1e3a8a;
+}
+
+/* LIST */
+ul {
+padding-left: 20px;
+}
+
+/* HOVER EFFECT */
+.card:hover {
+transform: translateY(-5px);
+transition: 0.3s;
+}
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  background: #1e3a8a;
+  color: white;
+  border-radius: 25px;
+  text-decoration: none;
+  transition: 0.3s;
+  align-items: center;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+}
+
+.hero {
+  text-align: center;
+  padding: 50px 20px;
+}
